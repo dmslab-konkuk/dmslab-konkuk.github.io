@@ -3,7 +3,27 @@ layout: page
 title: Gallery
 ---
 
-<br/>
+# 2026
+<details style="margin-bottom: 5px;">
+<summary>2026년 7월 6일 Summer Play Day</summary>
+<div style="text-align: center;">
+    <img src="../assets/img/homepage_gallery/20260706_SummerPlayDay/1.jpg" width="100%"/>
+</div>
+</details>
+
+<details style="margin-bottom: 5px;">
+<summary>2026년 7월 4일 Summer DMSLAB WorkShop</summary>
+<div style="text-align: center;">
+    <img src="../assets/img/homepage_gallery/20260704_SummerWorkShop/1.jpg" width="100%"/>
+</div>
+</details>
+
+<details style="margin-bottom: 30px;">
+<summary>2026년 1월 12일 Winter DMSLAB Workshop</summary>
+<div style="text-align: center;">
+    <img src="../assets/img/homepage_gallery/20260112_WinterWorkshop/1.jpg" width="100%"/>
+</div>
+</details>
 
 # 2025
 <details style="margin-bottom: 5px;">
@@ -64,7 +84,7 @@ title: Gallery
 </div>
 </details>
 
-<details style="margin-bottom: 5px;">
+<details style="margin-bottom: 30px;">
 <summary>2025년 1월 4일 Newyears Play Day</summary>
 <div style="text-align: center;">
     <img src="../assets/img/homepage_gallery/20250104_NewYearsPlayDay/1.png" width="100%"/>
@@ -74,7 +94,6 @@ title: Gallery
     <img src="../assets/img/homepage_gallery/20250104_NewYearsPlayDay/5.jpg" width="100%"/>
 </div>
 </details>
-<br>
 
 # 2024
 <details style="margin-bottom: 5px;">
