@@ -26,7 +26,7 @@ title: People
 * [WonJune Seo(서원준)](./SeoWonJune)
 * [Kyunghan Kim(김경한)](./KimKyunghan)
 * [Byungkwon Yoo(유병권)](./YooByungkwon)
-* [Hyunseop Kim(김현섭)](./KimHyunseop)
+* [Hyun Sup Kim(김현섭)](./KimHyunseop)
 
 ### M.S Course
 * [Ojae Won(원오재)](./WonOjae)
