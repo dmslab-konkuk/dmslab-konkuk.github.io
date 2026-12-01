@@ -10,6 +10,7 @@ title: Hyun Sup Kim
 * Natural Language Processing
 * AI Agent
 * SLM Multi-Agent Framework
+* SLM Knowledge Distillation
 
 ### Contact Info
 * Lab : Room 1207, New Engineering Building
